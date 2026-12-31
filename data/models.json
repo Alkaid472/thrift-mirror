@@ -1,0 +1,23 @@
+[
+  {
+    "id": "m1",
+    "title": "Model 1",
+    "description": "Front-facing, white tee and black trousers",
+    "image": "data/models/m1.jpg",
+    "disclosure": "Synthetic adult model, AI-generated"
+  },
+  {
+    "id": "m2",
+    "title": "Model 2",
+    "description": "Front-facing, grey tee and dark jeans",
+    "image": "data/models/m2.jpg",
+    "disclosure": "Synthetic adult model, AI-generated"
+  },
+  {
+    "id": "m3",
+    "title": "Model 3",
+    "description": "Front-facing, black tee and navy trousers",
+    "image": "data/models/m3.jpg",
+    "disclosure": "Synthetic adult model, AI-generated"
+  }
+]

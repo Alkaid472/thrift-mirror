@@ -1,0 +1,50 @@
+[
+  {
+    "modelId": "m1",
+    "listingId": "g1"
+  },
+  {
+    "modelId": "m1",
+    "listingId": "g3"
+  },
+  {
+    "modelId": "m1",
+    "listingId": "g6"
+  },
+  {
+    "modelId": "m1",
+    "listingId": "g7"
+  },
+  {
+    "modelId": "m2",
+    "listingId": "g2"
+  },
+  {
+    "modelId": "m2",
+    "listingId": "g4"
+  },
+  {
+    "modelId": "m2",
+    "listingId": "g5"
+  },
+  {
+    "modelId": "m2",
+    "listingId": "g8"
+  },
+  {
+    "modelId": "m3",
+    "listingId": "g3"
+  },
+  {
+    "modelId": "m3",
+    "listingId": "g6"
+  },
+  {
+    "modelId": "m3",
+    "listingId": "g2"
+  },
+  {
+    "modelId": "m3",
+    "listingId": "g7"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "g1",
+    "title": "Vintage Cropped Denim Jacket",
+    "brand": "Unbranded vintage",
+    "category": "Jackets",
+    "size": "M",
+    "measurements": {
+      "chest": 108,
+      "length": 61,
+      "waist": 100
+    },
+    "condition": "A",
+    "price": 48,
+    "garmentImage": "data/garments/g1.jpg",
+    "co2SavedKg": 18,
+    "waterSavedL": 1900,
+    "sellerNote": "Soft mid-wash denim with an easy cut and original metal buttons.",
+    "tone": "denim"
+  },
+  {
+    "id": "g2",
+    "title": "Camel Wool Overcoat",
+    "brand": "Estate find",
+    "category": "Coats",
+    "size": "L",
+    "measurements": {
+      "chest": 116,
+      "length": 105,
+      "waist": 112
+    },
+    "condition": "B",
+    "price": 89,
+    "garmentImage": "data/garments/g2.jpg",
+    "co2SavedKg": 28,
+    "waterSavedL": 2500,
+    "sellerNote": "Fully lined with light pilling at the cuffs.",
+    "tone": "coat"
+  },
+  {
+    "id": "g3",
+    "title": "1970s Floral Midi Dress",
+    "brand": "Unbranded vintage",
+    "category": "Dresses",
+    "size": "S",
+    "measurements": {
+      "chest": 88,
+      "length": 112,
+      "waist": 72
+    },
+    "condition": "A",
+    "price": 38,
+    "garmentImage": "data/garments/g3.jpg",
+    "co2SavedKg": 12,
+    "waterSavedL": 850,
+    "sellerNote": "Small floral print, side zip and a softly gathered skirt.",
+    "tone": "dress"
+  },
+  {
+    "id": "g4",
+    "title": "Blue Striped Button-Up Shirt",
+    "brand": "Closet clear-out",
+    "category": "Shirts",
+    "size": "M",
+    "measurements": {
+      "chest": 106,
+      "length": 72,
+      "waist": 102
+    },
+    "condition": "A",
+    "price": 24,
+    "garmentImage": "data/garments/g4.jpg",
+    "co2SavedKg": 7,
+    "waterSavedL": 720,
+    "sellerNote": "Blue and ivory stripes with a relaxed, slightly boxy cut.",
+    "tone": "shirt"
+  },
+  {
+    "id": "g5",
+    "title": "Vintage Leather Biker Jacket",
+    "brand": "Unbranded vintage",
+    "category": "Jackets",
+    "size": "S",
+    "measurements": {
+      "chest": 96,
+      "length": 54,
+      "waist": 86
+    },
+    "condition": "B",
+    "price": 110,
+    "garmentImage": "data/garments/g5.jpg",
+    "co2SavedKg": 30,
+    "waterSavedL": 2100,
+    "sellerNote": "Supple leather with natural creasing and intact hardware.",
+    "tone": "leather"
+  },
+  {
+    "id": "g6",
+    "title": "Cream Cable-Knit Sweater",
+    "brand": "Hand-knit",
+    "category": "Knitwear",
+    "size": "M",
+    "measurements": {
+      "chest": 110,
+      "length": 62,
+      "waist": 104
+    },
+    "condition": "B",
+    "price": 42,
+    "garmentImage": "data/garments/g6.jpg",
+    "co2SavedKg": 14,
+    "waterSavedL": 1200,
+    "sellerNote": "Warm oatmeal knit with minor pilling around the hem.",
+    "tone": "knit"
+  },
+  {
+    "id": "g7",
+    "title": "Sage Linen Blazer",
+    "brand": "Closet clear-out",
+    "category": "Jackets",
+    "size": "L",
+    "measurements": {
+      "chest": 112,
+      "length": 73,
+      "waist": 106
+    },
+    "condition": "A",
+    "price": 62,
+    "garmentImage": "data/garments/g7.jpg",
+    "co2SavedKg": 11,
+    "waterSavedL": 1100,
+    "sellerNote": "Unstructured flax linen with two front pockets.",
+    "tone": "blazer"
+  },
+  {
+    "id": "g8",
+    "title": "Burgundy Pullover Hoodie",
+    "brand": "Basics",
+    "category": "Sweatshirts",
+    "size": "XL",
+    "measurements": {
+      "chest": 124,
+      "length": 74,
+      "waist": 116
+    },
+    "condition": "C",
+    "price": 26,
+    "garmentImage": "data/garments/g8.jpg",
+    "co2SavedKg": 10,
+    "waterSavedL": 950,
+    "sellerNote": "Soft brushed fleece with fading and wear at one cuff.",
+    "tone": "hoodie"
+  }
+]
